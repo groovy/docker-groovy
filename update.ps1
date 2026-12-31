@@ -5,7 +5,7 @@ $ErrorActionPreference = "Stop"
 
 . "$PSScriptRoot\version-utils.ps1"
 
-$majorVersions = 3, 4, 5, 6
+$majorVersions = 3, 4, 5, 6, 7
 
 $tags = Invoke-RestMethod "https://api.github.com/repos/apache/groovy/tags?per_page=100"
 

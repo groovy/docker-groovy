@@ -23,6 +23,7 @@ jobs:
           - groovy-4
           - groovy-5
           - groovy-6
+          - groovy-7
         java-version:
           - jdk8
           - jdk11
@@ -38,6 +39,10 @@ jobs:
           - groovy-version: groovy-6
             java-version: jdk8
           - groovy-version: groovy-6
+            java-version: jdk11
+          - groovy-version: groovy-7
+            java-version: jdk8
+          - groovy-version: groovy-7
             java-version: jdk11
     steps:
       - name: checkout

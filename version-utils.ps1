@@ -13,7 +13,8 @@ function Test-GroovyPrerelease([string] $Version) {
 
 function Get-GroovyTagVersions([string] $Version) {
     if (Test-GroovyPrerelease $Version) {
-        return @($Version, ($Version -replace '\.\d+$'), ($Version -replace '\.\d+\.\d+$'))
+        $baseVersion = ($Version -split '-', 2)[0]
+        return @($Version, ($baseVersion -replace '\.\d+$'), ($baseVersion -replace '\.\d+\.\d+$'))
     }
     return @(
         $Version,
