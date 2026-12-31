@@ -17,7 +17,7 @@ _sed() {
 
 tags=$(curl -s 'https://api.github.com/repos/apache/groovy/tags?per_page=100')
 
-for majorVersion in 3 4 5 6; do
+for majorVersion in 3 4 5 6 7; do
   groovyTag=$(echo "$tags" | grep -Eo "GROOVY_${majorVersion}_[0-9]{1,2}_[0-9]{1,2}(_(ALPHA|BETA|RC)_[0-9]+)?" | head -n 1)
   groovyVersion=$(normalize_groovy_version "$groovyTag")
   echo "Updating Groovy ${majorVersion} to ${groovyVersion}"
